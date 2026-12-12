@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Lady of Guadalupe — Interactive Presentation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Subtle ambient starfield background -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-glow"></div>
+    <canvas id="starfield"></canvas>
+  </div>
+
+  <!-- Main Presentation Stage -->
+  <main id="deck" class="deck" aria-live="polite">
+
+    <!-- ==================== SLIDE 1: TITLE ==================== -->
+    <section class="slide active" data-title="Our Lady of Guadalupe" id="slide-1">
+      <div class="slide-inner title-layout">
+        <div class="title-content">
+          <p class="eyebrow">Tepeyac Hill &bull; December 12, 1531</p>
+          <h1 class="hero-title">Our Lady of<br /><span class="gold-text">Guadalupe</span></h1>
+          <p class="hero-subtitle">
+            The Story of St. Juan Diego, the Miraculous Tilma, and the Living Symbols Written in Heaven
+          </p>
+          <blockquote class="hero-quote">
+            &ldquo;Am I not here, I who am your Mother? Are you not under my shadow and protection?&rdquo;
+            <cite>&mdash; Nican Mopohua</cite>
+          </blockquote>
+          <div class="hero-actions">
+            <button class="btn btn-primary" data-goto="1">Begin Presentation &rarr;</button>
+            <button class="btn btn-ghost" data-goto="4">Jump to Interactive Tilma</button>
+          </div>
+        </div>
+        <div class="title-visual">
+          <div class="tilma-frame">
+            <img src="assets/virgen_de_guadalupe.jpg" alt="Our Lady of Guadalupe on the Tilma" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 2: HISTORICAL CONTEXT ==================== -->
+    <section class="slide" data-title="History &amp; Nican Mopohua" id="slide-2">
+      <div class="slide-inner standard-layout">
+        <header class="slide-header">
+          <p class="eyebrow">Historical Context &bull; 1531</p>
+          <h2>The <em>Nican Mopohua</em> &amp; the Meeting of Two Worlds</h2>
+        </header>
+
+        <div class="two-col history-grid">
+          <div class="card quote-card">
+            <span class="card-tag">Nican Mopohua &bull; Opening Lines</span>
+            <blockquote class="scripture-quote">
+              &ldquo;Ten years after the City of Mexico was conquered, with the arrows and shields put aside,
+              when there was peace in all the towns, just as it sprouted, faith now grows green, now opens
+              its corolla, the knowledge of the One by whom we all live: the true God.
+              <br /><br />
+              At that time, the year <strong>1531</strong>, a few days into the month of December&hellip;&rdquo;
+            </blockquote>
+            <p class="quote-note">
+              Written in Nahuatl (&ldquo;Here it is recounted&rdquo;), the <em>Nican Mopohua</em> preserves the
+              earliest indigenous account of the apparitions on Tepeyac Hill.
+            </p>
+          </div>
+
+          <div class="stack-cards">
+            <article class="card info-card">
+              <div class="card-badge">1521</div>
+              <div>
+                <h3>A Wounded Civilization</h3>
+                <p>
+                  A decade after the fall of Tenochtitlan, the Mexica (Aztec) people experienced profound
+                  cultural upheaval, grief, and deep tension with Spanish rule.
+                </p>
+              </div>
+            </article>
+
+            <article class="card info-card">
+              <div class="card-badge">Dec 12</div>
+              <div>
+                <h3>The Winter Solstice of 1531</h3>
+                <p>
+                  Under the Julian calendar, Tuesday, December 12 fell on the <strong>winter solstice</strong>&mdash;a
+                  pivotal day in the Mexica sacred calendar heralding the rebirth of the sun.
+                </p>
+              </div>
+            </article>
+
+            <article class="card info-card">
+              <div class="card-badge">Bridge</div>
+              <div>
+                <h3>A Visual Gospel for All</h3>
+                <p>
+                  Rather than arriving as a conqueror, Mary appeared as a pregnant indigenous woman speaking
+                  Nahuatl&mdash;communicating Christ through symbols the Mexica immediately understood.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 3: ST. JUAN DIEGO ==================== -->
+    <section class="slide" data-title="St. Juan Diego" id="slide-3">
+      <div class="slide-inner standard-layout">
+        <header class="slide-header">
+          <p class="eyebrow">The Messenger &bull; 1474 &ndash; 1548</p>
+          <h2>St. Juan Diego Cuauhtlatoatzin</h2>
+        </header>
+
+        <div class="juan-layout">
+          <figure class="portrait-card">
+            <img src="assets/juan-diego.png" alt="Historical portrait of St. Juan Diego Cuauhtlatoatzin" />
+            <figcaption>
+              <strong>Cuauhtlatoatzin</strong>
+              <span>&ldquo;The Talking Eagle&rdquo; &bull; 1474 &ndash; 1548</span>
+            </figcaption>
+          </figure>
+
+          <div class="juan-story">
+            <div class="card highlight-strip">
+              <p>
+                &ldquo;First She caused herself to be seen by an Indian named <strong>Juan Diego Cuauhtlatoatzin</strong>,
+                poor but worthy of respect; and then her Precious Image appeared before the recently named Bishop,
+                <strong>Don Fray Juan de Zum&aacute;rraga</strong>.&rdquo;
+              </p>
+            </div>
+
+            <div class="timeline">
+              <div class="timeline-item">
+                <div class="timeline-dot">1</div>
+                <div class="timeline-body">
+                  <h3>&ldquo;Juanito, Juan Dieguito&rdquo;</h3>
+                  <p>
+                    A humble Chichimeca convert born around 1474, Juan Diego walked miles to attend Mass.
+                    Our Lady addressed him with deep maternal affection as <em>&ldquo;the smallest of my children.&rdquo;</em>
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot">2</div>
+                <div class="timeline-body">
+                  <h3>Four Apparitions on Tepeyac (Dec 9 &ndash; 12, 1531)</h3>
+                  <p>
+                    She asked him to tell Bishop Zum&aacute;rraga to build a sacred house on Tepeyac where she
+                    could offer her love, compassion, and protection to all peoples.
+                  </p>
+                </div>
+              </div>
+
+              <div class="timeline-item">
+                <div class="timeline-dot">3</div>
+                <div class="timeline-body">
+                  <h3>Winter Roses &amp; the Unfolded Tilma</h3>
+                  <p>
+                    When the bishop asked for a sign, Our Lady healed Juan Diego&rsquo;s dying uncle and sent him
+                    to gather fresh Castilian roses blooming on the frozen hilltop. As he unfolded his rough cloak
+                    before the bishop, the roses fell&mdash;leaving her miraculous image imprinted upon the cloth.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 4: THE MIRACULOUS TILMA ==================== -->
+    <section class="slide" data-title="The Miraculous Tilma" id="slide-4">
+      <div class="slide-inner standard-layout">
+        <header class="slide-header">
+          <p class="eyebrow">The Ayate / Tilma &bull; Unexplained Preservation</p>
+          <h2>A Cloak That Defies Time and Science</h2>
+        </header>
+
+        <div class="tilma-facts-bar">
+          <div class="fact-pill">
+            <span class="fact-val">143 cm</span>
+            <span class="fact-lbl">Height of the Figure</span>
+          </div>
+          <div class="fact-pill">
+            <span class="fact-val">18 &ndash; 20 yrs</span>
+            <span class="fact-lbl">Young Indigenous Woman</span>
+          </div>
+          <div class="fact-pill">
+            <span class="fact-val">Agave Fiber</span>
+            <span class="fact-lbl">Coarse Maguey <em>Ayate</em></span>
+          </div>
+          <div class="fact-pill">
+            <span class="fact-val">~500 Years</span>
+            <span class="fact-lbl">Intact (Normally Lasts ~20 yrs)</span>
+          </div>
+        </div>
+
+        <div class="three-col miracle-grid">
+          <article class="card miracle-card">
+            <div class="miracle-year">1787</div>
+            <h3>The Painted Copies</h3>
+            <p>
+              Painters created reproductions and hung them in the Pocito de Guadalupe chapel to test
+              humidity and candle smoke. By <strong>1796</strong>, every copy had cracked and decayed.
+            </p>
+            <p class="miracle-footnote">
+              Meanwhile, the unvarnished original endured <strong>116 years</strong> of open exposure to smoke,
+              humidity, kisses, and rosaries without deteriorating.
+            </p>
+          </article>
+
+          <article class="card miracle-card">
+            <div class="miracle-year">1791</div>
+            <h3>The Nitric Acid Spill</h3>
+            <p>
+              While cleaning the silver frame, a worker accidentally spilled a solution of
+              <strong>nitric acid and water</strong>, which seeped behind the glass directly onto the upper
+              right side of the tilma.
+            </p>
+            <p class="miracle-footnote">
+              Instead of eating through the plant fiber, the corrosive acid left only a faint yellow stain
+              that has gradually faded over time.
+            </p>
+          </article>
+
+          <article class="card miracle-card">
+            <div class="miracle-year">1921</div>
+            <h3>The Altar Bomb</h3>
+            <p>
+              A factory worker hid dynamite inside a bouquet of flowers placed just feet from the image.
+              The blast demolished the <strong>marble altar steps</strong>, shattered nearby windows, and
+              bent a heavy brass crucifix.
+            </p>
+            <p class="miracle-footnote">
+              The fragile tilma&mdash;and even the protective glass in front of it&mdash;remained completely unharmed.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 5: INTERACTIVE TILMA EXPLORER ==================== -->
+    <section class="slide" data-title="Symbols of the Tilma" id="slide-5">
+      <div class="slide-inner explorer-layout">
+        <!-- Left: Interactive Image Stage -->
+        <div class="tilma-stage-col">
+          <div class="stage-toolbar">
+            <span class="stage-counter" id="visitedCounter">Explored: 0 / 14</span>
+            <div class="stage-toolbar-btns">
+              <button class="btn-chip" id="togglePinsBtn" title="Show or hide numbered hotspots">Hide Pins</button>
+              <button class="btn-chip" id="overviewSymbolBtn" title="Return to symbols overview">All Symbols</button>
+            </div>
+          </div>
+
+          <div class="tilma-stage">
+            <div class="tilma-hotspot-wrap" id="tilmaWrap">
+              <img
+                src="assets/virgen_de_guadalupe.jpg"
+                alt="Interactive Tilma of Our Lady of Guadalupe"
+                id="tilmaImg"
+                draggable="false"
+              />
+              <!-- 14 Hotspots injected by app.js -->
+              <div id="hotspotsLayer" class="hotspots-layer"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Symbol Detail & Selector Panel -->
+        <div class="inspector-col">
+          <div class="inspector-header">
+            <div>
+              <p class="eyebrow">Interactive Codex &bull; Click Any Number on the Tilma</p>
+              <h2 class="explorer-title">Symbols of the Tilma</h2>
+            </div>
+          </div>
+
+          <!-- Quick Number Bar 1-14 -->
+          <div class="symbol-pills" id="symbolPills" role="tablist" aria-label="Tilma Symbols 1 to 14"></div>
+
+          <!-- Dynamic Detail Area -->
+          <div class="inspector-card card" id="inspectorCard">
+            <!-- Populated dynamically by app.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SLIDE 6: PHOTO GALLERY ==================== -->
+    <section class="slide" data-title="Photo Gallery" id="slide-6">
+      <div class="slide-inner gallery-layout" id="galleryDropZone">
+        <header class="gallery-header">
+          <div>
+            <p class="eyebrow">Visual Reflections &bull; images/</p>
+            <h2>Photo Gallery</h2>
+          </div>
+
+          <div class="gallery-controls">
+            <span class="photo-count-pill" id="photoCountBadge">0 photos</span>
+            <label class="btn btn-secondary btn-sm" title="Select your local images/ folder">
+              Load <code>images/</code> Folder
+              <input type="file" id="folderPicker" webkitdirectory multiple accept="image/*" hidden />
+            </label>
+            <label class="btn btn-ghost btn-sm" title="Pick individual image files">
+              + Add Photos
+              <input type="file" id="filePicker" multiple accept="image/*" hidden />
+            </label>
+            <button class="btn btn-primary btn-sm" id="startSlideshowBtn" disabled>
+              &#9654; Slideshow
+            </button>
+          </div>
+        </header>
+
+        <!-- Empty state (shown until photos exist in images/photos.js or are loaded) -->
+        <div class="gallery-empty card" id="galleryEmpty">
+          <div class="empty-icon" aria-hidden="true">&#128444;</div>
+          <h3>Ready for Your Photos</h3>
+          <p>
+            Drop photos directly onto this slide, or click <strong>Load <code>images/</code> Folder</strong>
+            above to display all photos in your <code>images</code> folder immediately.
+          </p>
+          <div class="empty-tip">
+            <strong>Auto-load tip:</strong> Place your photos in the <code>images/</code> folder and add their
+            filenames to <code>images/photos.js</code> so they appear automatically every time you open this presentation.
+          </div>
+        </div>
+
+        <!-- Populated Multi-Photo Grid -->
+        <div class="gallery-grid" id="galleryGrid" hidden></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== FULLSCREEN LIGHTBOX (GALLERY) ==================== -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Photo Lightbox">
+    <button class="lb-close" id="lbClose" aria-label="Close lightbox">&times;</button>
+    <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous photo">&#10094;</button>
+    <figure class="lb-stage">
+      <img id="lbImg" src="" alt="" />
+      <figcaption class="lb-caption-bar">
+        <span id="lbCaption"></span>
+        <span id="lbCounter" class="lb-counter"></span>
+      </figcaption>
+    </figure>
+    <button class="lb-nav lb-next" id="lbNext" aria-label="Next photo">&#10095;</button>
+    <div class="lb-thumbs" id="lbThumbs"></div>
+  </div>
+
+  <!-- ==================== SLIDE OVERVIEW DRAWER ==================== -->
+  <div class="overview-modal" id="overviewModal" hidden role="dialog" aria-modal="true" aria-label="Slide Overview">
+    <div class="overview-panel card">
+      <div class="overview-head">
+        <h3>Jump to Slide</h3>
+        <button class="btn-chip" id="closeOverviewBtn">&times; Close</button>
+      </div>
+      <div class="overview-grid" id="overviewGrid"></div>
+    </div>
+  </div>
+
+  <!-- ==================== BOTTOM NAVIGATION HUD ==================== -->
+  <footer class="hud" aria-label="Presentation controls">
+    <div class="progress-track">
+      <div class="progress-fill" id="progressFill"></div>
+    </div>
+    <div class="hud-bar">
+      <div class="hud-left">
+        <button class="hud-btn" id="overviewBtn" title="Slide Overview (O)">&#9776; Slides</button>
+        <span class="hud-slide-title" id="hudSlideTitle">Our Lady of Guadalupe</span>
+      </div>
+
+      <div class="hud-center" id="hudDots" aria-label="Slide indicators"></div>
+
+      <div class="hud-right">
+        <span class="hud-counter" id="hudCounter">1 / 6</span>
+        <button class="hud-btn" id="prevSlideBtn" title="Previous Slide (&larr;)">&larr;</button>
+        <button class="hud-btn" id="nextSlideBtn" title="Next Slide (&rarr;)">&rarr;</button>
+        <button class="hud-btn" id="fullscreenBtn" title="Toggle Fullscreen (F)">&#x26F6;</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Load optional photo gallery manifest (works seamlessly over file:// too!) -->
+  <script src="images/photos.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
